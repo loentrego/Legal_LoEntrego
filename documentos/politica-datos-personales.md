@@ -50,7 +50,7 @@ Esta política cumple la Ley 1581 de 2012 y el Decreto 1074 de 2015 (que incorpo
 
 **Datos:**
 - nombre;
-- tipo y número de documento;
+- número de cédula de ciudadanía;
 - celular y correo;
 - usuario de acceso;
 - zona asignada;
