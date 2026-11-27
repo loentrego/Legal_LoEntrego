@@ -1,0 +1,27 @@
+/* =====================================================================
+   Legal · piezas propias (sobre la base de styles.css, igual que Técnico)
+   ===================================================================== */
+mark.dato { padding: 0 6px; border-radius: 6px; background: #FFF0E0; color: #B35A00; font-family: 'JetBrains Mono', monospace; font-size: 0.8em; font-weight: 600; }
+.pasos-legal { counter-reset: paso; list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+.pasos-legal li { counter-increment: paso; position: relative; padding: 0.75rem 1rem 0.75rem 3.1rem; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); font-size: 0.9375rem; color: var(--muted); }
+.pasos-legal li::before { content: counter(paso); position: absolute; left: 0.9rem; top: 0.75rem; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; background: var(--azul); color: #fff; font-family: 'Outfit', sans-serif; font-size: 0.8125rem; font-weight: 700; }
+.pasos-legal b { color: var(--text); }
+
+.copiable { position: relative; padding: 1rem 6rem 1rem 1.1rem; border-radius: 16px; background: #fff; border: 1px dashed #C8C2E6; font-size: 0.9375rem; line-height: 1.55; color: var(--text); }
+.copiable a { font-weight: 600; }
+.copiar { position: absolute; top: 50%; right: 0.9rem; translate: 0 -50%; padding: 0.45rem 0.9rem; border-radius: 10px; background: var(--lima); color: var(--tinta); font-family: 'Outfit', sans-serif; font-size: 0.8125rem; font-weight: 700; }
+.copiar:hover { background: #C3E64A; }
+
+.check { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+.check li { position: relative; padding: 0.75rem 1rem 0.75rem 2.75rem; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); font-size: 0.9375rem; color: var(--muted); }
+.check li::before { content: ''; position: absolute; left: 1rem; top: 0.95rem; width: 16px; height: 16px; border-radius: 5px; border: 2px solid #C8C2E6; background: #fff; }
+.check b { color: var(--text); }
+
+.downloads { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.toast { position: fixed; left: 50%; bottom: 1.5rem; z-index: 50; padding: 0.6rem 1rem; border-radius: 999px; background: var(--tinta); color: #fff; font-size: 0.875rem; font-weight: 600; translate: -50% 20px; opacity: 0; transition: all 0.2s var(--ease); pointer-events: none; }
+.toast[data-show] { translate: -50% 0; opacity: 1; }
+@media (max-width: 640px) {
+  .copiable { padding: 1rem 1rem 3.4rem; }
+  .copiar { top: auto; bottom: 0.8rem; translate: none; }
+  .downloads { grid-template-columns: 1fr; }
+}
