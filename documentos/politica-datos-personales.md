@@ -71,8 +71,7 @@ LoEntrego **no rastrea la ubicación en tiempo real** de los repartidores.
 **Datos:**
 - nombre;
 - celular;
-- dirección de entrega y notas de entrega;
-- ubicación aproximada de esa dirección.
+- dirección de entrega y notas de entrega.
 
 **Finalidad:** únicamente entregar el pedido e informar su estado.
 
