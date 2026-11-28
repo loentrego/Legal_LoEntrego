@@ -54,7 +54,7 @@ Esta política cumple la Ley 1581 de 2012 y el Decreto 1074 de 2015 (que incorpo
 - celular y correo;
 - usuario de acceso;
 - zona asignada;
-- jornadas y entregas realizadas.
+- entregas realizadas.
 
 **Finalidades:**
 - crear y administrar la cuenta;
